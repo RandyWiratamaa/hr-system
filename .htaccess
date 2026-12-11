@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^/?$ /absensi-restuibu/public/ [R=302,L]
